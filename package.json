@@ -1,0 +1,11 @@
+{
+  "name": "medicore-hms",
+  "version": "2.0.0",
+  "description": "MediCore Hospital Administration Management System",
+  "main": "app.js",
+  "dependencies": {
+    "express": "^4.18.3",
+    "sql.js": "^1.10.3",
+    "cors": "^2.8.5"
+  }
+}
